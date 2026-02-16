@@ -99,7 +99,7 @@ Optional: `WORKSPACE_DIR` (absolute path or relative to project root, default `.
 - `PORT` (default `3000`) — Port for the main server
 
 ### Opencode Server
-- `OPENCODE_PORT` (default `4096`) — Port for the Opencode server (always listens on localhost)
+- `OPENCODE_PORT` (default `4096`) — Internal port used by the Opencode server started inside the backend process (always listens on localhost)
 - `OPENCODE_MODEL` (default `claude-sonnet-4-5-20250929`) — AI model to use
 
 ## Design Direction
